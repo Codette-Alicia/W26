@@ -2,20 +2,23 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Planet Test - CSS</title>
+  <title>Planet Test - Three.js</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Flexbox container to put text and planet next to each other -->
   <div class="hero-section">
     <div class="text-content">
       <h1>Explore the Cosmos</h1>
-      <p>This is a lightweight CSS planet sitting neatly beside your text.</p>
+      <p>This is a true 3D Three.js planet rendered inside a specific container.</p>
     </div>
     
-    <div class="planet"></div>
+    <!-- Target container for the 3D canvas -->
+    <div id="planet-container"></div>
   </div>
 
+  <!-- Load Three.js library first, then your separate JS file -->
+  <script src="https://cloudflare.com"></script>
+  <script src="script.js"></script>
 </body>
 </html>
