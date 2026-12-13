@@ -5,12 +5,11 @@ body {
   margin: 0;
 }
 
-/* Centers the container for testing; easy to align left/right later */
 .hero-section {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 50px; /* Space between text and planet */
+  gap: 50px;
   min-height: 100vh;
   padding: 20px;
 }
@@ -19,21 +18,9 @@ body {
   max-width: 400px;
 }
 
-.planet {
-  width: 250px;
-  height: 250px;
-  border-radius: 50%;
-  /* Replace with a direct link to a seamless flat map image */
-  background-image: url('https://wikimedia.org');
-  background-size: cover;
-  background-repeat: repeat-x;
-  box-shadow: inset -25px -25px 40px rgba(0, 0, 0, 0.85), 
-              0 0 20px rgba(100, 180, 255, 0.3);
-  animation: rotatePlanet 25s linear infinite;
-  flex-shrink: 0; /* Prevents the planet from squishing on smaller screens */
-}
-
-@keyframes rotatePlanet {
-  from { background-position: 0% center; }
-  to { background-position: 200% center; }
+/* Sets the exact size of the 3D planet box */
+#planet-container {
+  width: 300px;
+  height: 300px;
+  flex-shrink: 0;
 }
